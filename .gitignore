@@ -1,0 +1,90 @@
+*.iml
+.gradle
+.idea
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Ignore personal/local config
+.claude/settings.local.json
+
+# Ignore credentials or anything sensitive
+.claude/secrets*
+
+# But NOT ignoring:
+# .claude/CLAUDE.md        → project instructions for Claude, very useful to share
+# .claude/skills/          → if you put submodules here, commit them
+# .claude/settings.json    → shared team settings (model, allowed tools, etc.)
+
+# Android generado
+*.iml
+.gradle/
+local.properties
+build/
+app/build/
+captures/
+
+# IntelliJ / Android Studio
+.idea/
+
+# Keys / keystores (¡lo que leakeaste!)
+*.jks
+*.keystore
+keystore.properties
+google-services.json   # si aplica
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Android generado
+*.iml
+.gradle/
+local.properties
+build/
+app/build/
+captures/
+
+# IntelliJ / Android Studio
+.idea/
+
+# Keys / keystores (¡lo que leakeaste!)
+*.jks
+*.keystore
+keystore.properties
+google-services.json   # si aplica
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Android generado
+*.iml
+.gradle/
+local.properties
+build/
+app/build/
+captures/
+
+# IntelliJ / Android Studio
+.idea/
+
+# Keys / keystores (¡lo que leakeaste!)
+*.jks
+*.keystore
+keystore.properties
+google-services.json   # si aplica
+
+# Claude Code
+.claude/
+CLAUDE.md

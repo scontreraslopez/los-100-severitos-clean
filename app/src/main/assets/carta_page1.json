@@ -1,0 +1,285 @@
+{
+  "mesa": {
+    "pagination": {
+      "current": 1,
+      "last": 2,
+      "next_url": "https://api.los100severitos.com/productos?page=2",
+      "prev_url": null,
+      "record_count": 12
+    },
+    "productos": [
+      {
+        "producto_id": 1,
+        "numero": 1,
+        "nombre_producto": "Jamón Gran Reserva y aceite de oliva",
+        "descripcion_producto": "Pan de chapata con jamón Gran Reserva y un chorrito de aceite de oliva virgen extra. Un clásico infalible.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "bajo"
+          }
+        ]
+      },
+      {
+        "producto_id": 2,
+        "numero": 2,
+        "nombre_producto": "Tortilla de patatas y tomate",
+        "descripcion_producto": "Montadito de tortilla de patatas casera con tomate natural. El desayuno de toda la vida.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 3,
+        "numero": 3,
+        "nombre_producto": "Pulled pork BBQ",
+        "descripcion_producto": "Cerdo desmenuzado cocinado a baja temperatura con salsa barbacoa ahumada. Para los carnívoros del grupo.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Mostaza",
+            "nivel_riesgo": "medio"
+          }
+        ]
+      },
+      {
+        "producto_id": 4,
+        "numero": 4,
+        "nombre_producto": "Pollo y salsa alioli",
+        "descripcion_producto": "Pechuga de pollo a la plancha con alioli casero. Clásico que nunca falla.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 5,
+        "numero": 6,
+        "nombre_producto": "Calamarcitos y mayonesa",
+        "descripcion_producto": "Anillas de calamar rebozadas y fritas con mayonesa casera. ¡Olé el marisco!",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Moluscos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 6,
+        "numero": 8,
+        "nombre_producto": "Bacon ahumado y queso madurado",
+        "descripcion_producto": "Lonchas de bacon ahumado con queso madurado fundido. El favorito de los estudiantes.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "De la casa",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 7,
+        "numero": 11,
+        "nombre_producto": "Tortilla de patatas y queso madurado",
+        "descripcion_producto": "Tortilla de patatas casera con queso madurado. Una combinación que engancha.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Clásicos",
+          "precio_producto": 1.5,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 8,
+        "numero": 18,
+        "nombre_producto": "Pollo, tomate y mojo picón",
+        "descripcion_producto": "Pollo a la plancha con tomate fresco y mojo picón canario. ¡Bienvenido al sur!",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Clásicos",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 9,
+        "numero": 23,
+        "nombre_producto": "Pollo kebab y salsa cheddar",
+        "descripcion_producto": "Pollo marinado al estilo kebab con salsa de queso cheddar. Fusión que conquista.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Clásicos",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 10,
+        "numero": 27,
+        "nombre_producto": "Pulled pork BBQ y salsa cheddar",
+        "descripcion_producto": "El pulled pork de siempre con extra de queso cheddar. El combo ganador.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Imprescindibles",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Mostaza",
+            "nivel_riesgo": "medio"
+          }
+        ]
+      },
+      {
+        "producto_id": 11,
+        "numero": 32,
+        "nombre_producto": "Lomo al ajillo y queso madurado",
+        "descripcion_producto": "Lomo de cerdo al ajillo con queso madurado. Para chuparse los dedos.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Imprescindibles",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 12,
+        "numero": 43,
+        "nombre_producto": "Bacon ahumado, tomate y mayonesa",
+        "descripcion_producto": "Bacon ahumado con tomate fresco y mayonesa. Un clásico reconfortante.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Imprescindibles",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      }
+    ]
+  }
+}
