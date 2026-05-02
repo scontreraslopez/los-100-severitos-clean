@@ -1,0 +1,219 @@
+{
+  "mesa": {
+    "pagination": {
+      "current": 2,
+      "last": 2,
+      "next_url": null,
+      "prev_url": "https://api.los100severitos.com/productos?page=1",
+      "record_count": 12
+    },
+    "productos": [
+      {
+        "producto_id": 13,
+        "numero": 48,
+        "nombre_producto": "Jamón Gran Reserva y mantequilla",
+        "descripcion_producto": "Jamón Gran Reserva con mantequilla de calidad. La sencillez elevada al máximo.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Especiales",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 14,
+        "numero": 60,
+        "nombre_producto": "Salmón ahumado y queso gorgonzola",
+        "descripcion_producto": "Salmón ahumado noruego con queso gorgonzola. Gourmet sin complicaciones.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "Especiales",
+          "precio_producto": 1.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Pescado",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 15,
+        "numero": 83,
+        "nombre_producto": "Burger queso madurado y bacon ahumado",
+        "descripcion_producto": "Mini hamburguesa con queso madurado y bacon ahumado crujiente. La estrella de MontyBurgers.",
+        "detalles": {
+          "categoria_producto": "MONTADITO",
+          "subcategoria_producto": "MontyBurgers",
+          "precio_producto": 2.0,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 16,
+        "nombre_producto": "Aceitunas de la abuela",
+        "descripcion_producto": "Aceitunas aliñadas con hierbas mediterráneas, tal y como las hacía la abuela.",
+        "detalles": {
+          "categoria_producto": "APERITIVO",
+          "subcategoria_producto": "Aperitivos",
+          "precio_producto": 1.2,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": []
+      },
+      {
+        "producto_id": 17,
+        "nombre_producto": "Cucurucho de patatas chips",
+        "descripcion_producto": "Patatas chips crujientes servidas en cucurucho. Perfectas para picar.",
+        "detalles": {
+          "categoria_producto": "APERITIVO",
+          "subcategoria_producto": "Aperitivos",
+          "precio_producto": 1.0,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 18,
+        "nombre_producto": "Patatas fritas con salsa cheddar y bacon",
+        "descripcion_producto": "Patatas fritas caseras bañadas en salsa de queso cheddar con daditos de bacon ahumado.",
+        "detalles": {
+          "categoria_producto": "APERITIVO",
+          "subcategoria_producto": "Para picar",
+          "precio_producto": 3.5,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 19,
+        "nombre_producto": "Nachos con salsa cheddar y guacamole",
+        "descripcion_producto": "Nachos crujientes con doble dip: salsa cheddar caliente y guacamole fresco.",
+        "detalles": {
+          "categoria_producto": "APERITIVO",
+          "subcategoria_producto": "Para picar",
+          "precio_producto": 3.5,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Lacteos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 20,
+        "nombre_producto": "Palomitas de pollo con mayonesa (9 uds)",
+        "descripcion_producto": "Bocados de pechuga rebozados y crujientes, servidos con mayonesa casera. Para compartir... o no.",
+        "detalles": {
+          "categoria_producto": "APERITIVO",
+          "subcategoria_producto": "Para picar",
+          "precio_producto": 4.0,
+          "vegetariano_producto": false
+        },
+        "alergenos_producto": [
+          {
+            "nombre_alergeno": "Gluten",
+            "nivel_riesgo": "alto"
+          },
+          {
+            "nombre_alergeno": "Huevos",
+            "nivel_riesgo": "alto"
+          }
+        ]
+      },
+      {
+        "producto_id": 21,
+        "nombre_producto": "Refresco de Cola",
+        "descripcion_producto": "El refresco clásico bien fresquito. En vaso grande.",
+        "detalles": {
+          "categoria_producto": "BEBIDA",
+          "precio_producto": 1.5,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": []
+      },
+      {
+        "producto_id": 22,
+        "nombre_producto": "Agua mineral con gas",
+        "descripcion_producto": "Agua mineral natural con gas. Perfecta para acompañar cualquier montadito.",
+        "detalles": {
+          "categoria_producto": "BEBIDA",
+          "precio_producto": 1.0,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": []
+      },
+      {
+        "producto_id": 23,
+        "nombre_producto": "Zumo natural de naranja",
+        "descripcion_producto": "Naranja exprimida en el momento. Vitamina C en vaso.",
+        "detalles": {
+          "categoria_producto": "BEBIDA",
+          "precio_producto": 2.0,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": []
+      },
+      {
+        "producto_id": 24,
+        "nombre_producto": "Té frío de limón",
+        "descripcion_producto": "Té negro infusionado con limón natural y servido frío. Refrescante y sin azúcar añadido.",
+        "detalles": {
+          "categoria_producto": "BEBIDA",
+          "precio_producto": 1.5,
+          "vegetariano_producto": true
+        },
+        "alergenos_producto": []
+      }
+    ]
+  }
+}
