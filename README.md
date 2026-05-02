@@ -2,6 +2,14 @@
 
 Aplicación Android de ejemplo para examen de DAM/DAW. Muestra la carta de un restaurante ficticio llamado "Los 100 Severitos", con listado de productos filtrable por categoría y pantalla de detalle.
 
+## Ramas
+
+Tenemos 3 ramas, cada una en un estado:
+
+- **Rama main**: Solución de referencia propuesta para el ejercicio.
+- **Rama starting-retrofit-only**: Punto de arranque del examen sólo para la parte de retrofit.
+- **Rama starting-retrofit-and-nav**: Punto de arranque del examen para la parte de retrofit + MVVM y navegación.
+
 ---
 
 ## Descripción funcional
